@@ -1,0 +1,26 @@
+# Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Deep Learning
+tensorflow==2.15.0
+keras==3.0.0
+
+# Image Processing
+opencv-python==4.9.0.79
+Pillow==10.2.0
+
+# Numerical Computing
+numpy==1.26.3
+
+# Data Science (for training notebooks)
+pandas==2.1.4
+matplotlib==3.8.2
+scikit-learn==1.4.0
+
+# Jupyter (for training scripts)
+jupyter==1.0.0
+notebook==7.0.6
+
+# Additional utilities
+python-dotenv==1.0.0
